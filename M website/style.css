@@ -1,0 +1,161 @@
+ul>li{
+    display: inline;
+    hover{
+        color: green;
+
+}}
+div.container {
+    
+        font-size: 20px;
+
+}
+.out{
+    margin-right: 700px;
+    padding: 30px;
+    word-spacing: 5px;
+}
+
+
+h1{
+    margin-left: 50px;
+    color: green;
+}
+div.box1{
+   width: 450px;
+   height: 700px;
+   position: absolute;
+   top: 60px;
+   left: 0;
+   font-size: 20px;
+   word-spacing: 7px;
+   color: rgb(77, 77, 158);
+   
+}
+div.box2{
+     width: 450px;
+   height: 700px;
+   position: absolute ;
+   top: 70px;
+   right: 5px;
+}
+div.second-page1{
+    width: 450px;
+    height: 700px;
+    position: relative;
+    left: 1px;
+    top: 390px;
+}
+div.second-page2{
+    width: 500px;
+    height: 700px;
+    position: absolute;
+    top: 500px;
+     left: 720px;
+     font-size: 20px;
+   word-spacing: 3px;
+   color: rgb(77, 77, 158);
+
+}
+div.third-page{
+    box-shadow:  5px 5px 25px gray;
+    width: 100%;
+    height: 700px;
+    position: relative;
+    top: 600px;
+color: rgb(153, 144, 144);
+font-size: 20px;
+word-spacing: 5px;
+   
+
+}
+img#pic1 {
+   border-radius: 40%;
+   
+}
+.two{
+    text-align: center;
+    color: rgb(8, 8, 19);
+    align-self: center;
+    margin: 40px;
+} 
+.three{
+    color: rgb(33, 33, 58);
+    text-align: center;
+    align-self: center;
+}
+.it{
+    display: flex;
+    flex-direction: row;
+    align-content: center;
+    height: 680px;
+    align-self: center;
+    
+}
+.four{
+    color :rgb(33, 33, 58) ;
+    text-align: center;
+    align-self: center;
+
+}
+.no{
+    height: 680px;
+    margin: 100px;
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    align-content: flex-start;
+    margin: 180px;
+
+}
+.no4{
+    align-self: center;
+    position: relative;
+    left: -950px;
+    top: -40px;
+}
+.no5{
+    align-self: center;
+    position: relative;
+    left: -950px;
+    top: -30px;
+}
+.no6{
+    align-self: center;
+    position: relative;
+        left: -950px;
+    top: -30px;
+
+    
+}
+.form{
+    color: rgb(40, 40, 105)
+    
+}
+.form1{
+    background-color: green;
+    color: white;
+    width: 400px;
+    line-height: 30px;
+}
+.lit{
+    color: rgb(30, 71, 30);
+    display: flex;
+    height: 800px;
+    align-items: center;
+    justify-content: space-between;
+}
+.last{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    color: rgb(84, 84, 172);
+    background-color:rgb(157, 216, 157) ;
+
+}
+.last1{
+align-self: flex-start;
+}
+.last2{
+    align-self: flex-end;
+
+}
